@@ -9,7 +9,7 @@ My version's purpose is for :
 
 Using Unity 2019.3.0a9
 
-### What do you want to kno:
+#### What do you want to know :
 * [[Progress|Progress]]
 * Contribute
 * Todo
