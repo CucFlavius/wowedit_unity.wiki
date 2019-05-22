@@ -107,16 +107,17 @@ Here you can see the current state of the project:
 
 | M2 | Description | Parsed | Implemented |
 |----|----|----|----|
-|  | MD20/MD21 | ✓ | % |
-|  | TXID | ✓ | X |
-|  | SKID | X | X |
-|  | PFID | X | X |
-|  | SFID | X | X |
-|  | AFID | X | X |
-|  | BFID | X | X |
-|  | LDV1 | X | X |
-|  | RPID | X | X |
-|  | GPID | X | X |
+| MD20/MD21 | File Header | ✓ | % |
+| TXID | Texture Ids | ✓ | X |
+| SKID | Skeleton Ids | X | X |
+| PFID | Phys File Ids | X | X |
+| SFID | Skin File Ids | X | X |
+| AFID | Animation Ids | X | X |
+| BFID | Bone Ids | X | X |
+| LDV1 | LoD Data | X | X |
+| RPID | Recursive Particle Ids | X | X |
+| GPID | Geometry ParticleIds | X | X |
+| EXP2 | Extended Particles | X | X |
 
 | Misc | Description | Parsed | Implemented |
 |----|----|----|----|
