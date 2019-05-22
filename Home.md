@@ -9,7 +9,7 @@ My version's purpose is for :
 
 Using Unity 2019.3.0a9
 
-Here are the current wiki pages :
+### What do you want to kno:
 * [[Progress|Progress]]
 * Contribute
 * Todo
